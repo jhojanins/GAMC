@@ -1,4 +1,3 @@
-# EmergentesBigData
 ## Sistema de tratamiento de datos en tiempo real
 
 Este proyecto implementa una arquitectura robusta para la ingesta, procesamiento, almacenamiento y visualización de datos masivos en tiempo real. El sistema está diseñado para monitorear variables ambientales y estructurales (Calidad del aire, Ruido, Datos de subsuelo) permitiendo la toma de decisiones basada en datos.
